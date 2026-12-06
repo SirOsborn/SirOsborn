@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160" role="img" aria-label="Tokkatot FMS">
+<style>text { font-family: Georgia, 'Times New Roman', serif; } .t { fill: #E8C77A; font-size: 19px; font-style: italic; }
+.l { fill: #9c8763; font-size: 13px; } .v { fill: #E9DCC0; font-size: 15px; }
+.fade { animation: in 600ms ease-out both; } @keyframes in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } }</style>
+<rect x="0.5" y="0.5" width="399" height="159" rx="6" fill="#17110C" stroke="#3a2a1a"/>
+<rect x="5.5" y="5.5" width="389" height="149" rx="3" fill="none" stroke="#C9A35B" stroke-opacity="0.35"/>
+<path d="M50 13c-1-3-2-5-3-6l-1 5c-6-6-19-10-36-6 6 3 8 7 7 12 4-2 8-1 10 3 3-3 8-3 11 1 3-3 7-2 9 2l3 5 3-5c2-4 6-5 9-2 3-4 8-4 11-1 2-4 6-5 10-3-1-5 1-9 7-12-17-4-30 0-36 6l-1-5c-1 1-2 3-3 6z" fill="#C9A35B" transform="translate(22 19) scale(0.28)"/>
+<text class="t" x="56" y="34">Tokkatot FMS</text>
+<text class="l" x="24" y="66">Farm management system: offline-first, ledger-based books,</text><text class="l" x="24" y="84">row-level security, four roles. 29 decision records.</text><circle cx="30" cy="139" r="6" fill="#3178c6"/><text class="v" x="42" y="144" font-size="13">TypeScript · PostgreSQL</text>
+</svg>
