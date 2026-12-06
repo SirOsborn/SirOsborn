@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://digitalosborn.me"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3200&pause=900&color=C9A35B&center=true&vCenter=true&width=640&lines=Data+Science+%26+AI+student+at+CamTech;Co-founder+%26+tech+lead+of+Tokkatot;A+model+that+would+rather+say+%22I'm+not+sure%22;Day+dreamer%2C+night+thinker" alt="Data Science and AI student at CamTech. Co-founder and tech lead of Tokkatot. Day dreamer, night thinker."></a>
+<a href="https://digitalosborn.me"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3200&pause=900&color=C9A35B&center=true&vCenter=true&width=640&lines=Data+Science+%26+AI+student+at+CamTech;Co-founder+%26+tech+lead+of+Tokkatot;Day+dreamer%2C+night+thinker" alt="Data Science and AI student at CamTech. Co-founder and tech lead of Tokkatot. Day dreamer, night thinker."></a>
 
 <a href="https://digitalosborn.me"><img src="https://img.shields.io/badge/Portfolio-digitalosborn.me-C9A35B?style=for-the-badge&labelColor=17110C" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/heng-sun/"><img src="https://img.shields.io/badge/LinkedIn-Heng_Sun-C9A35B?style=for-the-badge&logo=linkedin&logoColor=E9DCC0&labelColor=17110C" alt="LinkedIn"></a>
